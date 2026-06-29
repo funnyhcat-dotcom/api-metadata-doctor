@@ -1,0 +1,21 @@
+{
+  "name": "api-metadata-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API metadata and custom fields documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-metadata-doctor": "bin/api-metadata-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-metadata-doctor.js examples/good.md --min-score 85 && node bin/api-metadata-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "metadata", "custom-fields", "documentation", "developer-experience", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-metadata-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-metadata-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-metadata-doctor#readme"
+}

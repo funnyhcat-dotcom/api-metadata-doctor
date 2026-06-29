@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="api-metadata-doctor social preview">
+  <rect width="1280" height="640" fill="#14532d"/>
+  <rect x="86" y="86" width="1108" height="468" rx="36" fill="#020617" stroke="#86efac" stroke-width="4"/>
+  <text x="140" y="210" fill="#f0fdf4" font-family="ui-monospace, Menlo, monospace" font-size="64" font-weight="700">api-metadata-doctor</text>
+  <text x="140" y="295" fill="#bbf7d0" font-family="system-ui" font-size="34">Make metadata and custom fields safe to use.</text>
+  <text x="140" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">limits • types • indexing • privacy • webhooks</text>
+  <rect x="140" y="430" width="425" height="62" rx="14" fill="#86efac"/>
+  <text x="165" y="471" fill="#14532d" font-family="ui-monospace, Menlo, monospace" font-size="28" font-weight="700">npx api-metadata-doctor</text>
+</svg>
